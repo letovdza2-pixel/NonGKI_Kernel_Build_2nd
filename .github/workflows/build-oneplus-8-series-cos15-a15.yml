@@ -12,16 +12,16 @@ env:
   CUSTOM_CMDS : "CLANG_TRIPLE=aarch64-linux-gnu-"
   EXTRA_CMDS : "BRAND_SHOW_FLAG=oneplus LD=ld.lld LLVM=1 LLVM_IAS=1"
 
-  KERNEL_SOURCE : "https://github.com/JackA1ltman/android_kernel_oneplus_sm8250_los_noksu.git"
+  KERNEL_SOURCE : "https://github.com"
   KERNEL_BRANCH : "stable/android17"
 
-  CLANG_SOURCE : "https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.0/LLVM-20.1.0-Linux-X64.tar.xz"
+  CLANG_SOURCE : "https://github.com"
   CLANG_BRANCH : ""
 
   GCC_GNU : false
-  GCC_64_SOURCE : "https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9.git"
+  GCC_64_SOURCE : "https://googlesource.com"
   GCC_64_BRANCH : "android12L-release"
-  GCC_32_SOURCE : "https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9.git"
+  GCC_32_SOURCE : "https://googlesource.com"
   GCC_32_BRANCH : "android12L-release"
 
   DEFCONFIG_SOURCE: ""
@@ -29,16 +29,16 @@ env:
   DEFCONFIG_ORIGIN_IMAGE: ""
   DEFCONFIG_FROM_BOOT: false
 
-  KERNELSU_SOURCE : "https://raw.githubusercontent.com/tiann/KernelSU/refs/heads/main/kernel/setup.sh"
+  KERNELSU_SOURCE : "https://githubusercontent.com"
   KERNELSU_BRANCH : "v0.9.5"
 
   KERNELSU_AUTO_GET : "true"
-  KERNELSU_AUTO_FORK : "next"
+  KERNELSU_AUTO_FORK : "bakasu"
 
   SUSFS_ENABLE : true
   SUSFS_FIXED : true
 
-  AK3_SOURCE : "https://github.com/osm0sis/AnyKernel3.git"
+  AK3_SOURCE : "https://github.com"
   AK3_BRANCH : "master"
 
   BOOT_SOURCE : ""
@@ -73,7 +73,7 @@ env:
   KPM_ENABLE: "false"
   KPM_INLINE: "false"
   KPM_KPATCH_NEXT: "false"
-  KPM_PATCH_SOURCE: "https://raw.githubusercontent.com/SukiSU-Ultra/SukiSU_patch/refs/heads/main/kpm/patch_linux"
+  KPM_PATCH_SOURCE: "https://githubusercontent.com"
 
   BASEBAND_GUARD_ENABLE: "true"
   BASEBAND_GUARD_BOOT: "false"
@@ -134,7 +134,7 @@ jobs:
           sudo apt build-dep pahole
           sudo apt install cmake libbpf-dev libdw-dev
 
-          git clone https://github.com/acmel/dwarves.git --depth 1
+          git clone https://github.com --depth 1
           cd dwarves
           mkdir build && cd build
 
